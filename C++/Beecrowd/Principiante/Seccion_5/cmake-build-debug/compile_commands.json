@@ -1,0 +1,14 @@
+[
+{
+  "directory": "E:/Programming/Beecrowd/Principiante/Seccion_5/Seccion-5/cmake-build-debug",
+  "command": "C:\\Users\\balle\\AppData\\Local\\Programs\\CLion\\bin\\mingw\\bin\\g++.exe -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Seccion_5.dir\\Brazil_World_Cup.cpp.obj -c E:\\Programming\\Beecrowd\\Principiante\\Seccion_5\\Seccion-5\\Brazil_World_Cup.cpp",
+  "file": "E:/Programming/Beecrowd/Principiante/Seccion_5/Seccion-5/Brazil_World_Cup.cpp",
+  "output": "E:/Programming/Beecrowd/Principiante/Seccion_5/Seccion-5/cmake-build-debug/CMakeFiles/Seccion_5.dir/Brazil_World_Cup.cpp.obj"
+},
+{
+  "directory": "E:/Programming/Beecrowd/Principiante/Seccion_5/Seccion-5/cmake-build-debug",
+  "command": "C:\\Users\\balle\\AppData\\Local\\Programs\\CLion\\bin\\mingw\\bin\\g++.exe -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Seccion_5.dir\\Matriz_Cuadrada_I.cpp.obj -c E:\\Programming\\Beecrowd\\Principiante\\Seccion_5\\Seccion-5\\Matriz_Cuadrada_I.cpp",
+  "file": "E:/Programming/Beecrowd/Principiante/Seccion_5/Seccion-5/Matriz_Cuadrada_I.cpp",
+  "output": "E:/Programming/Beecrowd/Principiante/Seccion_5/Seccion-5/cmake-build-debug/CMakeFiles/Seccion_5.dir/Matriz_Cuadrada_I.cpp.obj"
+}
+]
