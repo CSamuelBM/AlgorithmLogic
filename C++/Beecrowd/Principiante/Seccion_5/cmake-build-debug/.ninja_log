@@ -1,0 +1,11 @@
+# ninja log v7
+1	205	7995747438700000	CMakeFiles/Seccion_5.dir/main.cpp.obj	4aa9fac58c95cafa
+22	750	7995747440000000	CMakeFiles/Seccion_5.dir/Matriz_Cuadrada_1.cpp.obj	dce2b72871b73ed0
+733	1061	7995759220000000	Seccion_5.exe	f177b7aef19c7627
+105	355	7995758402100000	CMakeFiles/Seccion_5.dir/Square_Matrix_II.cpp.obj	5a1fef216fa9497d
+49	945	8021629229100000	CMakeFiles/Seccion_5.dir/Matriz_Cuadrada_I.cpp.obj	a542fef9625a5cd1
+62	855	8021629260000000	CMakeFiles/Seccion_5.dir/Brazil_World_Cup.cpp.obj	4f2593d0a278910a
+31	1358	8021628900000000	CMakeFiles/Seccion_5.dir/C++/Brazil_World_Cup.cpp.obj	1864ba21da11856e
+4	1380	8021628894900000	CMakeFiles/Seccion_5.dir/C++/Matriz_Cuadrada_I.cpp.obj	caec2d524b2b6b3d
+4	1313	8021631960000000	build.ninja	d5eb5eaef79b68d0
+4	1313	8021631960000000	E:/Programming/Beecrowd/Principiante/Seccion_5/Seccion-5/cmake-build-debug/cmake_install.cmake	d5eb5eaef79b68d0
